@@ -16,3 +16,4 @@ langchain_chroma
 langchain_openai
 langchain_groq
 duckduckgo-search
+wikipedia
